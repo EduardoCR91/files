@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =============================================
+       META & SEO
+  ============================================= -->
+  <script src="https://t.contentsquare.net/uxa/9dafe475f0fef.js"></script>
+
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HumedApp — Explora, reporta y protege el Humedal de Techo desde tu celular. Próximamente en Google Play Store. Únete a la comunidad que cuida Bogotá." />
+  <meta name="keywords" content="humedal de techo, humedApp, app ambiental, biodiversidad bogotá, reportar avistamiento, conservación bogotá" />
+  <meta name="author" content="HumedApp" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="HumedApp — Protege el Humedal de Techo" />
+  <meta property="og:description" content="La app que conecta a los bogotanos con su humedal. Reporta, explora y conserva desde tu celular." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://humedapp.co" />
+  <meta property="og:image" content="https://humedapp.co/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HumedApp — Protege el Humedal de Techo" />
+  <meta name="twitter:description" content="La app que conecta a los bogotanos con su humedal." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://humedapp.co" />
+
+  <!-- Favicon (inline SVG como data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cpath d='M28 6C28 6 12 18 12 30C12 38.8 19.2 46 28 46C36.8 46 44 38.8 44 30C44 18 28 6 28 6Z' fill='%231A7A4A'/%3E%3Cpath d='M28 18C28 18 20 24.8 20 31C20 35.4 23.6 39 28 39C32.4 39 36 35.4 36 31C36 24.8 28 18 28 18Z' fill='%232EAD6B'/%3E%3Ccircle cx='28' cy='31' r='5' fill='%23FAFCFA'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "HumedApp",
+    "description": "App para explorar, reportar y proteger el Humedal de Techo en Bogotá.",
+    "operatingSystem": "Android",
+    "applicationCategory": "EnvironmentApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "COP" }
+  }
+  </script>
+
+  <title>HumedApp — Explora y protege el Humedal de Techo</title>
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / NAV
+  ============================================= -->
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav__logo" aria-label="HumedApp inicio">
+        <svg width="32" height="32" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+          <path d="M28 6C28 6 12 18 12 30C12 38.8 19.2 46 28 46C36.8 46 44 38.8 44 30C44 18 28 6 28 6Z" fill="#1A7A4A"/>
+          <path d="M28 18C28 18 20 24.8 20 31C20 35.4 23.6 39 28 39C32.4 39 36 35.4 36 31C36 24.8 28 18 28 18Z" fill="#2EAD6B"/>
+          <circle cx="28" cy="31" r="5" fill="#FAFCFA"/>
+        </svg>
+        <span>Humed<strong>App</strong></span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <a href="#descarga" class="btn btn--sm btn--primary nav__cta">
+        Próximamente
+      </a>
+
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú móvil" hidden>
+      <ul role="list">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#descarga" class="btn btn--primary">Próximamente en Play Store</a>
+    </div>
+  </header>
+
+
+  <main id="inicio">
+
+    <!-- =============================================
+         HERO SECTION
+    ============================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Decoraciones de fondo -->
+      <div class="hero__bg-orb hero__bg-orb--green" aria-hidden="true"></div>
+      <div class="hero__bg-orb hero__bg-orb--orange" aria-hidden="true"></div>
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="badge">🌿 Próximamente en Play Store</span>
+          <h1 id="hero-title" class="hero__title">
+            El humedal<br>
+            <em>te necesita.</em><br>
+            Tú lo necesitas.
+          </h1>
+          <p class="hero__subtitle">
+            HumedApp conecta a los bogotanos con el Humedal de Techo. Reporta avistamientos,
+            identifica especies y únete a la comunidad que protege este ecosistema vital.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#descarga" class="btn btn--primary btn--lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 18.5C3 19.3 3.7 20 4.5 20h15c.8 0 1.5-.7 1.5-1.5V6L16 1H4.5C3.7 1 3 1.7 3 2.5v16z" stroke="currentColor" stroke-width="1.5"/><path d="M16 1v5h5M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Notifícame el lanzamiento
+            </a>
+            <a href="#como-funciona" class="btn btn--ghost btn--lg">
+              Ver cómo funciona ↓
+            </a>
+          </div>
+
+          <div class="hero__stats" aria-label="Estadísticas del humedal">
+            <div class="hero__stat">
+              <strong>+120</strong>
+              <span>especies registradas</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <strong>16 ha</strong>
+              <span>de ecosistema protegido</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <strong>+500</strong>
+              <span>ciudadanos en lista de espera</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mockup del teléfono -->
+        <div class="hero__mockup reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__screen">
+              <div class="phone__app">
+                <div class="phone__app-header">
+                  <p class="phone__app-title">HumedApp</p>
+                  <p class="phone__app-sub">Humedal de Techo</p>
+                  <div class="phone__stats-row">
+                    <div class="phone__stat-card">
+                      <span>☀️</span>
+                      <strong>18°C</strong>
+                      <small>Soleado</small>
+                    </div>
+                    <div class="phone__stat-card">
+                      <span>💧</span>
+                      <strong>65%</strong>
+                      <small>Humedad</small>
+                    </div>
+                    <div class="phone__stat-card">
+                      <span>💨</span>
+                      <strong>12 km/h</strong>
+                      <small>Calidad Aire</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone__banner">
+                  <p class="phone__banner-title">🌿 Biodiversidad Local</p>
+                  <p class="phone__banner-sub">Conoce las especies que habitan aquí.</p>
+                </div>
+                <div class="phone__btns">
+                  <div class="phone__btn phone__btn--green">👁 Reportar Avistamiento</div>
+                  <div class="phone__btn phone__btn--orange">⚠️ Reportar Riesgo</div>
+                </div>
+                <div class="phone__news">
+                  <p class="phone__news-label">Noticias Recientes</p>
+                  <div class="phone__news-item">
+                    <div class="phone__news-thumb">🌧️</div>
+                    <div>
+                      <p class="phone__news-title">Jornada de limpieza comunitaria</p>
+                      <p class="phone__news-date">Hace 2 días</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Elementos flotantes del mockup -->
+          <div class="phone__float phone__float--1">🦜 Loro orejiamarillo</div>
+          <div class="phone__float phone__float--2">📍 Zona norte</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         BENEFICIOS (Features vs Benefits)
+    ============================================= -->
+    <section id="beneficios" class="section section--cream" aria-labelledby="beneficios-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section-label">¿Por qué HumedApp?</span>
+          <h2 id="beneficios-title" class="section__title">No solo una app.<br>Un compromiso.</h2>
+          <p class="section__body">Cada función de HumedApp está diseñada para que proteger el humedal sea tan fácil como tomar una foto.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal" style="--delay: 0ms">
+            <div class="benefit-card__icon" aria-hidden="true">📍</div>
+            <h3 class="benefit-card__title">Reporta en segundos</h3>
+            <p class="benefit-card__body">¿Ves algo inusual? Abre la app, toca el botón y listo. Tu reporte llega a expertos en tiempo real, sin formularios complicados.</p>
+            <span class="benefit-card__tag">Para ciudadanos</span>
+          </article>
+
+          <article class="benefit-card reveal" style="--delay: 80ms">
+            <div class="benefit-card__icon" aria-hidden="true">🔬</div>
+            <h3 class="benefit-card__title">Conoce tu ecosistema</h3>
+            <p class="benefit-card__body">Accede al catálogo de más de 120 especies del humedal. Fotos, datos científicos y estado de conservación en la palma de tu mano.</p>
+            <span class="benefit-card__tag">Educativo</span>
+          </article>
+
+          <article class="benefit-card reveal" style="--delay: 160ms">
+            <div class="benefit-card__icon" aria-hidden="true">🌡️</div>
+            <h3 class="benefit-card__title">Monitoreo en tiempo real</h3>
+            <p class="benefit-card__body">Temperatura, humedad y calidad del aire del humedal, actualizados constantemente. Saber es el primer paso para actuar.</p>
+            <span class="benefit-card__tag">Datos en vivo</span>
+          </article>
+
+          <article class="benefit-card reveal" style="--delay: 240ms">
+            <div class="benefit-card__icon" aria-hidden="true">👥</div>
+            <h3 class="benefit-card__title">Comunidad activa</h3>
+            <p class="benefit-card__body">Entérate de jornadas de limpieza, talleres y noticias de tu barrio. Juntos somos el sistema de alerta temprana más poderoso.</p>
+            <span class="benefit-card__tag">Comunidad</span>
+          </article>
+
+          <article class="benefit-card reveal" style="--delay: 320ms">
+            <div class="benefit-card__icon" aria-hidden="true">🗺️</div>
+            <h3 class="benefit-card__title">Mapa interactivo</h3>
+            <p class="benefit-card__body">Visualiza avistamientos, zonas de riesgo y rutas de sendero en un mapa actualizado por la propia comunidad.</p>
+            <span class="benefit-card__tag">Exploración</span>
+          </article>
+
+          <article class="benefit-card reveal" style="--delay: 400ms">
+            <div class="benefit-card__icon" aria-hidden="true">🔔</div>
+            <h3 class="benefit-card__title">Alertas inteligentes</h3>
+            <p class="benefit-card__body">Recibe notificaciones cuando se detecta una especie rara cerca de ti o cuando hay un riesgo activo en el humedal.</p>
+            <span class="benefit-card__tag">Alertas</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         CTA INTERMEDIO #1
+    ============================================= -->
+    <section class="cta-band" aria-labelledby="cta1-title">
+      <div class="cta-band__bg" aria-hidden="true"></div>
+      <div class="container cta-band__inner reveal">
+        <div class="cta-band__text">
+          <span class="badge badge--light">Lanzamiento 2025</span>
+          <h2 id="cta1-title" class="cta-band__title">Sé el primero en<br><em>descargarla.</em></h2>
+          <p class="cta-band__body">Más de 500 bogotanos ya están en lista de espera. ¿Te unirás a quienes protegen el Humedal de Techo?</p>
+        </div>
+        <div class="cta-band__action">
+          <a href="#descarga" class="btn btn--orange btn--lg">
+            Quiero ser el primero →
+          </a>
+          <p class="cta-band__disclaimer">Gratis. Sin publicidad. Sin datos vendidos.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         CÓMO FUNCIONA (Explicación del Producto)
+    ============================================= -->
+    <section id="como-funciona" class="section" aria-labelledby="como-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section-label">Así de simple</span>
+          <h2 id="como-title" class="section__title">Tres pasos para<br>marcar la diferencia.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal" style="--delay: 0ms">
+            <div class="step__number" aria-hidden="true">01</div>
+            <div class="step__content">
+              <h3 class="step__title">Descarga y regístrate</h3>
+              <p class="step__body">En menos de 2 minutos tienes tu cuenta lista. Solo nombre, correo y listo — sin procesos complicados ni datos innecesarios.</p>
+            </div>
+            <div class="step__visual step__visual--1" aria-hidden="true">📱</div>
+          </article>
+
+          <div class="step-connector" aria-hidden="true"></div>
+
+          <article class="step reveal" style="--delay: 120ms">
+            <div class="step__number" aria-hidden="true">02</div>
+            <div class="step__content">
+              <h3 class="step__title">Explora y observa</h3>
+              <p class="step__body">Visita el humedal con la app abierta. Consulta el mapa, identifica especies con la cámara y lee los datos del ecosistema en tiempo real.</p>
+            </div>
+            <div class="step__visual step__visual--2" aria-hidden="true">🌿</div>
+          </article>
+
+          <div class="step-connector" aria-hidden="true"></div>
+
+          <article class="step reveal" style="--delay: 240ms">
+            <div class="step__number" aria-hidden="true">03</div>
+            <div class="step__content">
+              <h3 class="step__title">Reporta y protege</h3>
+              <p class="step__body">Avista un pájaro raro o una zona contaminada. Un toque y tu reporte llega a los expertos. Tú eres el guardián del humedal.</p>
+            </div>
+            <div class="step__visual step__visual--3" aria-hidden="true">🛡️</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SOCIAL PROOF / TESTIMONIOS
+    ============================================= -->
+    <section id="testimonios" class="section section--dark" aria-labelledby="testimonios-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section-label">Lo que dice la comunidad</span>
+          <h2 id="testimonios-title" class="section__title" style="color:var(--color-white)">
+            Bogotanos que ya<br><em>cuidan su humedal.</em>
+          </h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal" style="--delay: 0ms">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">"Llevaba años pasando por el humedal sin entender lo que veía. Desde que probé HumedApp en el beta, cada caminata es una clase de biología. Ya identifiqué 14 especies de aves."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">MP</div>
+              <div>
+                <cite class="testimonial__name">María Paula Restrepo</cite>
+                <p class="testimonial__role">Profesora, Fontibón</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--delay: 100ms">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">"Reporté una zona con basuras ilegales y en menos de 48 horas ya había gestión. Nunca pensé que una app pudiera tener un impacto tan rápido y real en mi barrio."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">JC</div>
+              <div>
+                <cite class="testimonial__name">Jorge Camelo</cite>
+                <p class="testimonial__role">Residente, Kennedy</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--delay: 200ms">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">"Como bióloga me encanta que los datos de los ciudadanos sean tan útiles. HumedApp está cerrando la brecha entre la ciencia y la comunidad de una forma que no había visto antes."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">SV</div>
+              <div>
+                <cite class="testimonial__name">Sara Valencia</cite>
+                <p class="testimonial__role">Bióloga, Universidad Nacional</p>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+
+        <!-- Logos de medios / aliados -->
+        <div class="media-logos reveal" aria-label="Como nos mencionaron">
+          <p class="media-logos__label">Apoyado por</p>
+          <div class="media-logos__row">
+            <span class="media-logo">Secretaría Distrital de Ambiente</span>
+            <span class="media-logo">Universidad Nacional</span>
+            <span class="media-logo">Humedales Bogotá</span>
+            <span class="media-logo">WWF Colombia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         CTA INTERMEDIO #2
+    ============================================= -->
+    <section class="cta-band cta-band--light" aria-labelledby="cta2-title">
+      <div class="container cta-band__inner reveal">
+        <div class="cta-band__text">
+          <h2 id="cta2-title" class="cta-band__title cta-band__title--dark">
+            El humedal no puede<br>esperar. <em>Tú tampoco.</em>
+          </h2>
+          <p class="cta-band__body cta-band__body--dark">
+            Cada reporte cuenta. Cada avistamiento importa. Descárgala cuando esté disponible y empieza a hacer la diferencia desde el primer día.
+          </p>
+        </div>
+        <div class="cta-band__action">
+          <a href="#descarga" class="btn btn--primary btn--lg">
+            Avisar cuando esté lista →
+          </a>
+          <p class="cta-band__disclaimer cta-band__disclaimer--dark">Recibirás un solo correo. Nada más.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         FAQ
+    ============================================= -->
+    <section id="faq" class="section section--cream" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section-label">Preguntas frecuentes</span>
+          <h2 id="faq-title" class="section__title">Todo lo que quieres<br>saber.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿Cuándo estará disponible HumedApp?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Estamos en fase final de desarrollo. El lanzamiento está programado para 2025 en Google Play Store. Deja tu correo en el formulario de abajo y serás el primero en saberlo — te enviamos un solo aviso, sin spam.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿HumedApp es gratuita?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Sí, completamente gratis. Siempre. No hay versión premium, no hay suscripción. El acceso a la información ambiental no debería tener precio para ningún ciudadano.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿Qué hago si veo algo preocupante en el humedal?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Con HumedApp puedes reportar riesgos como contaminación, basuras, animales heridos o actividades ilegales con un solo toque. El reporte llega a las autoridades ambientales y a nuestra red de expertos para gestión inmediata.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿Necesito ser experto en biología para usarla?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Para nada. HumedApp está diseñada para cualquier persona, desde niños hasta adultos mayores. Si puedes tomar una foto con tu celular, puedes usar HumedApp. Los expertos se encargan de validar y clasificar la información.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿Mis datos personales están seguros?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Sí. HumedApp no vende datos a terceros, nunca. Solo pedimos nombre y correo para crear tu cuenta. Los reportes pueden hacerse de forma anónima si así lo prefieres. Cumplimos con la Ley 1581 de protección de datos de Colombia.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              ¿Solo funciona en el Humedal de Techo?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Por ahora sí, nos enfocamos en el Humedal de Techo para garantizar calidad. Pero nuestro plan es expandir a los 15 humedales de Bogotá en futuras versiones. ¡El tuyo podría ser el próximo!</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         PRE-FOOTER / DESCARGA CTA
+    ============================================= -->
+    <section id="descarga" class="prefooter" aria-labelledby="descarga-title">
+      <div class="prefooter__bg" aria-hidden="true"></div>
+      <div class="container prefooter__inner">
+        <div class="prefooter__content reveal">
+          <div class="prefooter__logo" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 56 56" fill="none">
+              <path d="M28 6C28 6 12 18 12 30C12 38.8 19.2 46 28 46C36.8 46 44 38.8 44 30C44 18 28 6 28 6Z" fill="#2EAD6B"/>
+              <path d="M28 18C28 18 20 24.8 20 31C20 35.4 23.6 39 28 39C32.4 39 36 35.4 36 31C36 24.8 28 18 28 18Z" fill="#1A7A4A"/>
+              <circle cx="28" cy="31" r="5" fill="#FAFCFA"/>
+            </svg>
+          </div>
+          <h2 id="descarga-title" class="prefooter__title">
+            Próximamente en<br><em>Google Play Store.</em>
+          </h2>
+          <p class="prefooter__body">
+            Deja tu correo y te avisamos el día del lanzamiento. Sé parte de los primeros guardianes digitales del Humedal de Techo.
+          </p>
+
+          <!-- Formulario de notificación -->
+          <form class="notify-form" id="notify-form" novalidate aria-label="Formulario de notificación de lanzamiento">
+            <div class="notify-form__group">
+              <label for="notify-email" class="sr-only">Tu correo electrónico</label>
+              <input
+                type="email"
+                id="notify-email"
+                name="email"
+                placeholder="tu@correo.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="notify-email-error"
+              />
+              <button type="submit" class="btn btn--orange">
+                Notifícame
+              </button>
+            </div>
+            <p id="notify-email-error" class="notify-form__error" role="alert" aria-live="polite" hidden></p>
+            <p class="notify-form__success" id="notify-success" role="status" aria-live="polite" hidden>
+              ✅ ¡Listo! Te avisaremos cuando HumedApp esté disponible.
+            </p>
+          </form>
+
+          <!-- Play Store badge (placeholder) -->
+          <div class="store-badge">
+            <a href="#descarga" class="store-badge__btn" aria-label="Próximamente en Google Play Store">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.18 23.4c.34.2.73.2 1.1 0l12.72-7.37-2.97-2.97L3.18 23.4zM.4 1.4C.15 1.73 0 2.17 0 2.7v18.6c0 .53.15.97.4 1.3L.5 22.7l10.43-10.43v-.24L.5 1.5.4 1.4zm18.32 10.44l-2.4-1.4-3.3 3.3 3.3 3.3 2.42-1.41c.69-.4.69-1.4-.02-1.79zM4.28.6L17 7.97l-2.97 2.97L4.28.6z"/></svg>
+              Próximamente en Google Play
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo" aria-label="HumedApp inicio">
+          <svg width="28" height="28" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+            <path d="M28 6C28 6 12 18 12 30C12 38.8 19.2 46 28 46C36.8 46 44 38.8 44 30C44 18 28 6 28 6Z" fill="#1A7A4A"/>
+            <path d="M28 18C28 18 20 24.8 20 31C20 35.4 23.6 39 28 39C32.4 39 36 35.4 36 31C36 24.8 28 18 28 18Z" fill="#2EAD6B"/>
+            <circle cx="28" cy="31" r="5" fill="#FAFCFA"/>
+          </svg>
+          Humed<strong>App</strong>
+        </a>
+        <p class="footer__tagline">Explora y protege el Humedal de Techo.<br>Bogotá, Colombia.</p>
+        <div class="footer__social" aria-label="Redes sociales">
+          <a href="#" aria-label="Instagram de HumedApp" class="footer__social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter de HumedApp" class="footer__social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook de HumedApp" class="footer__social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__links" aria-label="Links del footer">
+        <div class="footer__col">
+          <h3 class="footer__col-title">Producto</h3>
+          <ul role="list">
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#descarga">Próximamente</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__col-title">Comunidad</h3>
+          <ul role="list">
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#">Aliados</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__col-title">Legal</h3>
+          <ul role="list">
+            <li><a href="#">Términos de servicio</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Tratamiento de datos</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2025 HumedApp. Todos los derechos reservados.</p>
+        <p class="footer__copy">Hecho con 🌿 para el Humedal de Techo, Bogotá.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
